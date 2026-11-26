@@ -2,14 +2,14 @@
 # SPDX-License-Identifier: MPL-2.0
 
 name        : helium-bin
-version     : "0.22.4.1"
-release     : 21
+version     : "0.22.5.1"
+release     : 22
 homepage    : https://helium.computer/
 upstreams   :
-    - https://github.com/imputnet/helium-linux/releases/download/0.22.4.1/helium-0.22.4.1-x86_64_linux.tar.xz:
-        hash: 00d0fd239315549e91253cf2495b021a403ccf98977a7925742b020c0577bd2c
-    - https://raw.githubusercontent.com/imputnet/helium-linux/0.22.4.1/package/net.imput.helium.metainfo.xml:
-        hash: adf5c5d437105df6bf6e2117e83f939134d8b0f0f1f94d441ca626fc8e169ef2
+    - https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64_linux.tar.xz:
+        hash: 2d5ba1e03c4da061de9adf2b714b967ab55b7b017b37cd93080fdb97c0038886
+    - https://raw.githubusercontent.com/imputnet/helium-linux/0.22.5.1/package/net.imput.helium.metainfo.xml:
+        hash: bb750f6f6eb5a6e8ed898bcbcc3bc1ff7360012caa1540588b7bf9233197697c
         unpack: false
         rename: net.imput.helium.metainfo.xml
 summary     : Private, fast, and honest web browser
